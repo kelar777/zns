@@ -70,9 +70,9 @@ background-position: center;
 
 .departments {
     display: inline-block;
-    width: 150px;
+    width: 160px;
     margin: 10px;
-    background-color: rgb(243, 242, 242);
+    background-color: rgb(7, 145, 25);
     box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.2);
     border-radius: 20px;
     overflow: hidden;
@@ -81,8 +81,8 @@ background-position: center;
 }
 
 .departments img {
-    width:150px;
-    height: 100px;
+    width:160px;
+    height: 120px;
     object-fit: cover;
 
 }
@@ -115,6 +115,22 @@ background-position: center;
 }
 .details a:hover {
     background-color: #0056b3;
+}
+
+.buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.buttons button {
+    background-color: #0ba131;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
 }
 
 /* Responsive Design */
