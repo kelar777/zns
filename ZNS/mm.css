@@ -1,0 +1,102 @@
+/* global styles */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+/* section */
+
+#main {
+    padding: 10px;
+    background-image: linear-gradient(rgba(9, 5, 54, 0.3), rgba(5, 4, 46, 0.7)), url(photo/zns.jpg);
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center; 
+    }
+
+h1 {
+    font-size: 2.5rem; 
+    margin-bottom: 1rem;
+    color: white;
+    text-align: center;
+    transform: uppercase;
+}
+p {
+    font-size: 1.2rem;
+    color: white;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    transform: uppercase;
+}
+
+
+/* ranks styles */
+#Ranks {
+    margin-top: 2rem;
+    padding: 1rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+}
+
+#Ranks h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+#Ranks p {
+    color: white;
+    text-align: center;
+}
+
+.Ranks-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.Ranks-container img {
+    width: 80px; /* Adjust as needed */
+    height: auto; /* Maintain aspect ratio */
+}
+
+.details {
+    color: white;
+}
+
+.cost {
+    color: white;
+}
+.buy-now {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* footer styles */
+footer {
+    background-color: #05042E;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
